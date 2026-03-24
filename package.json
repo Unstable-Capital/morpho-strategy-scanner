@@ -1,0 +1,33 @@
+{
+  "name": "morpho-strategy-scanner",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "scan:vaults": "node scripts/scan-vault-v2.js",
+    "scan:collateral": "node scripts/scan-all-markets-collateral.js",
+    "scan": "npm run scan:vaults && npm run scan:collateral"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Unstable-Capital/morpho-strategy-scanner.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Unstable-Capital/morpho-strategy-scanner/issues"
+  },
+  "homepage": "https://github.com/Unstable-Capital/morpho-strategy-scanner#readme",
+  "dependencies": {
+    "@morpho-org/blue-sdk": "^5.20.0",
+    "@morpho-org/blue-sdk-viem": "^4.6.0",
+    "@morpho-org/liquidation-sdk-viem": "^2.20.0",
+    "dotenv": "^17.3.1",
+    "ethers": "^6.16.0",
+    "graphql": "^16.13.1",
+    "graphql-request": "^7.4.0",
+    "viem": "^2.47.6"
+  }
+}
