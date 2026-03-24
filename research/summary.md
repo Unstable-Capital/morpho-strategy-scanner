@@ -65,24 +65,27 @@ Non-yield-generating tokens (WBTC, cbBTC, WETH, XAUt, PAXG, PEPE, etc.) are excl
 
 ## Panel 2: Curator/Provider Ranking
 
-V2 Vault curators ranked by total vault TVL on Ethereum mainnet.
+Curators ranked by V2 vault TVL on Ethereum mainnet. V1 TVL column shows their MetaMorpho (V1) vault TVL separately.
+Note: V1 and V2 TVLs are **not additive** — V2 vaults can allocate into V1 vaults (via MetaMorpho adapters), so there is overlap. They form a Venn diagram: some deposits go directly into V1, some into V2, and V2 may route through V1 or directly to lending markets.
 
-| # | Curator | V2 Vault TVL | # Vaults | Net APY Range | Style | Strategy | Detail |
-|---|---------|-------------|----------|---------------|-------|----------|--------|
-| 1 | Sentora | $458.4M | 3 | 1.5-6.4% | Conservative | ML-driven risk models, PYUSD/RLUSD lending against bluechip collateral (cbBTC, wstETH, weETH, sUSDe, syrupUSDC). Former IntoTheBlock + Trident Digital merger, Ripple-backed. | [detail](curators/sentora.md) |
-| 2 | Sky Money | $245.1M | 5 | 4.0-4.8% | Conservative-Moderate | Spark Liquidity Layer deploys USDS into Morpho. Three tiers: Savings (sUSDS collateral, 96.5% LLTV), Flagship (bluechip mix, 86% LLTV), Risk Capital (stUSDS, 86% LLTV). Yield feeds back to Sky Savings Rate. | [detail](curators/sky-money.md) |
-| 3 | Steakhouse Financial | $201.4M | 11 | 0.3-8.3% | Conservative-Moderate | Largest curator (~$1.5B total). "Worst-of" collateral rating (AA-C). "Dual engine" rotates crypto lending + RWA. Three tiers: Prime (7-day timelock), High Yield (3-day), Reservoir (deep liquidity). Aragon DAO guardian. | [detail](curators/steakhouse.md) |
-| 4 | Gauntlet | $91.6M | 3 | 2.6-7.1% | Moderate | Agent-based simulation (ABS) risk platform. Three tiers: Prime (bluechip only), Balanced/Core (mixed), Frontier (novel collateral, PTs, syrupUSDC). Zero bad debt track record. 0-15% perf fees. | [detail](curators/gauntlet.md) |
-| 5 | August Digital | $25.3M | 2 | 4.7-8.2% | Moderate | Institutional prime brokerage (Fractal Network). Upshift retail access. Non-custodial, NAV volatility protection, 24hr timelock. Backed by Dragonfly, Hack VC. | [detail](curators/august-digital.md) |
-| 6 | Clearstar | $21.4M | 3 | 2.9-20.6% | Moderate-Aggressive | Swiss asset manager ($1B+ AUM). Advanced strategies: leverage, concentrated liquidity, IL hedging via derivatives. ForDeFi + Hypernative security partners. | [detail](curators/clearstar.md) |
-| 7 | kpk (karpatkey) | $21.2M | 4 | 1.7-7.5% | Conservative-Moderate | DAO treasury manager ($1B+ under management). Agent-powered vaults with automated rebalancing + exit agents (35-46% yield uplift). 0% perf fee. Tier-based allocation (A/B/C). | [detail](curators/kpk.md) |
-| 8 | Hyperithm | $20.9M | 3 | 1.6-3.8% | Moderate | Regulated digital asset manager (Japan FSA + Korea FIU). Samsung Next, Coinbase Ventures backed. Proprietary allocation algorithm. Real-time monitoring with auto-withdrawal on emergencies. | [detail](curators/hyperithm.md) |
-| 9 | Api3 | $13.2M | 3 | 3.0-19.2% | Moderate | Oracle provider turned curator. Unique OEV (Oracle Extractable Value) capture — structural yield advantage unavailable to other curators. Commits own treasury capital. | [detail](curators/api3.md) |
-| 10 | AlphaPing | $11.3M | 4 | 6.2-16.1% | Moderate-Aggressive | Swiss DeFi-native (est. 2017). Mandate-driven, anti-discretionary approach. "Risk = definition + enforcement, not prediction." Core + Enhanced vault tiers. Multi-protocol (Morpho, Euler, IPOR). | [detail](curators/alphaping.md) |
-| 11 | Avantgarde | $9.5M | 3 | 1.4-2.7% | Conservative-Moderate | Enzyme Finance co-founders (2016 — oldest DeFi team). Conservative vs Dynamic tiers. Data-driven market selection, concentration limits, dynamic rebalancing. | [detail](curators/avantgarde.md) |
-| 12 | Stake DAO | $5.7M | 1 | 10.8% | Aggressive | veToken/Curve specialist. Unique niche: boosted Curve LP tokens as collateral. 2.5x CRV boost via Liquid Lockers. Highest yield among curators surveyed. More exotic collateral = higher risk. | [detail](curators/stake-dao.md) |
-| 13 | Yearn | $4.9M | 2 | 3.0-3.5% | Moderate | DeFi pioneer (2020). Three tiers: Yearn/OG/Degen. Automated hourly reallocation. Api3 OEV partnership. GitHub Actions + Tenderly monitoring. Morpho is small part of broader Yearn ecosystem. | [detail](curators/yearn.md) |
-| 14 | Keyrock | $1.8M | 1 | 4.2% | Conservative | Brussels market maker (170+ employees). Deploys idle trading inventory. Proprietary asset modeling. Fixed-rate support in V2. Dual perspective as both supplier and borrower. | [detail](curators/keyrock.md) |
+| # | Curator | V2 Vault TVL | V1 Vault TVL | Net APY Range | Style | Strategy | Detail |
+|---|---------|-------------|-------------|---------------|-------|----------|--------|
+| 1 | Steakhouse Financial | $201.4M | $834.4M | 0.3-8.3% | Conservative-Moderate | Largest curator. "Worst-of" collateral rating (AA-C). "Dual engine" rotates crypto lending + RWA. Three tiers: Prime (7-day timelock), High Yield (3-day), Reservoir (deep liquidity). Aragon DAO guardian. | [detail](curators/steakhouse.md) |
+| 2 | Gauntlet | $91.6M | $568.0M | 2.6-7.1% | Moderate | Agent-based simulation (ABS) risk platform. Three tiers: Prime (bluechip only), Balanced/Core (mixed), Frontier (novel collateral, PTs, syrupUSDC). Zero bad debt track record. 0-15% perf fees. | [detail](curators/gauntlet.md) |
+| 3 | Sentora | $458.4M | $458.4M | 1.5-6.4% | Conservative | ML-driven risk models, PYUSD/RLUSD lending against bluechip collateral (cbBTC, wstETH, weETH, sUSDe, syrupUSDC). IntoTheBlock + Trident Digital merger, Ripple-backed. | [detail](curators/sentora.md) |
+| 4 | Sky Money | $245.1M | — | 4.0-4.8% | Conservative-Moderate | Spark Liquidity Layer deploys USDS into Morpho. Three tiers: Savings (sUSDS, 96.5% LLTV), Flagship (bluechip mix, 86% LLTV), Risk Capital (stUSDS, 86% LLTV). Yield feeds Sky Savings Rate. | [detail](curators/sky-money.md) |
+| 5 | Hyperithm | $20.9M | $41.2M | 1.6-3.8% | Moderate | Regulated digital asset manager (Japan FSA + Korea FIU). Samsung Next, Coinbase Ventures backed. Proprietary allocation algorithm. Real-time monitoring with auto-withdrawal on emergencies. | [detail](curators/hyperithm.md) |
+| 6 | kpk (karpatkey) | $21.2M | $29.0M | 1.7-7.5% | Conservative-Moderate | DAO treasury manager ($1B+ under management). Agent-powered vaults with automated rebalancing + exit agents (35-46% yield uplift). 0% perf fee. Tier-based allocation (A/B/C). | [detail](curators/kpk.md) |
+| 7 | August Digital | $25.3M | $25.8M | 4.7-8.2% | Moderate | Institutional prime brokerage (Fractal Network). Upshift retail access. Non-custodial, NAV volatility protection, 24hr timelock. Backed by Dragonfly, Hack VC. | [detail](curators/august-digital.md) |
+| 8 | Clearstar | $21.4M | $10.3M | 2.9-20.6% | Moderate-Aggressive | Swiss asset manager ($1B+ AUM). Advanced strategies: leverage, concentrated liquidity, IL hedging via derivatives. ForDeFi + Hypernative security partners. | [detail](curators/clearstar.md) |
+| 9 | AlphaPing | $11.3M | $18.4M | 6.2-16.1% | Moderate-Aggressive | Swiss DeFi-native (est. 2017). Mandate-driven, anti-discretionary approach. "Risk = definition + enforcement, not prediction." Core + Enhanced vault tiers. Multi-protocol (Morpho, Euler, IPOR). | [detail](curators/alphaping.md) |
+| 10 | MEV Capital | — | $14.6M | — | Aggressive | DeFi-native risk manager. Focuses on Pendle PT and higher-risk collateral markets. 10 V1 vaults. | — |
+| 11 | Api3 | $13.2M | $11.0M | 3.0-19.2% | Moderate | Oracle provider turned curator. Unique OEV (Oracle Extractable Value) capture — structural yield advantage unavailable to other curators. Commits own treasury capital. | [detail](curators/api3.md) |
+| 12 | Avantgarde | $9.5M | $0.1M | 1.4-2.7% | Conservative-Moderate | Enzyme Finance co-founders (2016 — oldest DeFi team). Conservative vs Dynamic tiers. Data-driven market selection, concentration limits, dynamic rebalancing. | [detail](curators/avantgarde.md) |
+| 13 | Yearn | $4.9M | $8.8M | 3.0-3.5% | Moderate | DeFi pioneer (2020). Three tiers: Yearn/OG/Degen. Automated hourly reallocation. Api3 OEV partnership. GitHub Actions + Tenderly monitoring. Morpho is small part of broader Yearn ecosystem. | [detail](curators/yearn.md) |
+| 14 | Stake DAO | $5.7M | — | 10.8% | Aggressive | veToken/Curve specialist. Unique niche: boosted Curve LP tokens as collateral. 2.5x CRV boost via Liquid Lockers. Highest yield among curators surveyed. More exotic collateral = higher risk. | [detail](curators/stake-dao.md) |
+| 15 | RE7 Labs | — | $4.0M | — | Aggressive | High-beta curator. 10% perf fee. 8 V1 vaults across WETH, cbBTC, USDC. | — |
+| 16 | Keyrock | $1.8M | $2.5M | 4.2% | Conservative | Brussels market maker (170+ employees). Deploys idle trading inventory. Proprietary asset modeling. Fixed-rate support in V2. Dual perspective as both supplier and borrower. | [detail](curators/keyrock.md) |
 
 ---
 
@@ -97,7 +100,7 @@ V2 Vault curators ranked by total vault TVL on Ethereum mainnet.
 6. **sUSDD's 20% APY** is subsidy-dependent (TRON DAO) — sustainability is questionable
 
 ### Curators
-1. **Top 3 curators** (Sentora, Sky Money, Steakhouse) control ~$905M or ~80% of V2 vault TVL
+1. **Top 3 curators by V1 TVL** (Steakhouse $834M, Gauntlet $568M, Sentora $458M) — V2 adoption varies: Sentora is fully V2, Steakhouse/Gauntlet have most TVL still in V1
 2. **Tiering is universal** — every major curator offers conservative → aggressive tiers (Prime/Core/Frontier, Savings/Flagship/Risk Capital, etc.)
 3. **Automation is differentiating** — kpk's agent-powered vaults (35-46% yield uplift) and Yearn's hourly reallocation show real-time optimization becoming table stakes
 4. **Api3's OEV capture** is a genuinely unique structural advantage — no other curator can replicate without being an oracle provider
