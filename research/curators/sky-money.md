@@ -92,3 +92,39 @@ Sky Governance exclusively controls the SLL. All vault allocations follow govern
 - [Sky Story on Morpho](https://morpho.org/stories/sky/)
 - [Spark Liquidity Layer Docs](https://docs.spark.fi/user-guides/spark-liquidity-layer)
 - [D3M Repository (GitHub)](https://github.com/sky-ecosystem/dss-direct-deposit)
+
+---
+
+## Job Opportunities
+
+### Open Positions (as of 2026-03-29)
+
+**Source: [Sky.money](https://sky.money)**
+
+Sky.money does not appear to have a dedicated careers page. Hiring for the Sky ecosystem is done through **Atlas Axis**, a startup venture incubated by Sky that develops and operationalizes the Atlas governance framework. Phoenix Labs (the R&D company behind Spark Protocol) also contributes to the ecosystem but had no publicly listed openings at time of research.
+
+**Source: LinkedIn**
+
+*No active Sky Protocol / sky.money job listings found on LinkedIn.* Sky does not appear to maintain a dedicated LinkedIn company page for the protocol (searches return Sky the European media company). Previous postings for Head of Business Development (Remote, US) and Ecosystem Governance Architect (Remote) are now closed.
+
+**Source: Web3 Career Boards**
+
+**[cryptocurrencyjobs.co — Sky](https://cryptocurrencyjobs.co/startups/sky/)**
+
+*No open positions found.* The page states: "There are no job openings at Sky listed on Cryptocurrency Jobs right now." Two previously posted positions are now closed:
+- Ecosystem Governance Architect (Remote) -- Closed
+- Head of Business Development (Remote, US) -- Closed
+
+**[web3.career — MakerDAO](https://web3.career/web3-companies/makerdao)**
+
+The following positions were listed historically but most appear to be legacy MakerDAO-era postings and may no longer be active:
+1. **Ecosystem Governance Architect** — Remote | Full-time Contract | $180,000--$400,000/yr (CLOSED)
+   > Founding team role at Atlas Axis. Steward all aspects of end-to-end Atlas governance workflows: conduct original research, prepare data for Atlas integration, set up and refine core infrastructure and meta-rules, coordinate with ecosystem stakeholders, and draft/validate governance documentation. Requires exceptional analytical and writing skills, familiarity with the Atlas protocol and Sky ecosystem, proficiency with Notion, and comfort navigating complex legal/ethical issues. 2+ year commitment required. Compensation in DAI and MKR with bonus potential.
+2. **Smart Contract Engineer — Collateral Engineering Services** — Denver, CO | Full-time | $72,000--$105,000/yr
+3. **Operations Manager** — Remote (CET timezone) | Full-time | $54,000--$72,000/yr
+4. **Content Developer (Maker Academy)** — New York, NY | Full-time | $58,000--$80,000/yr
+5. **DevOps Engineer** — Remote | Full-time | $54,000--$72,000/yr
+6. **APAC Growth Manager** — Singapore | Full-time | $26,000--$69,000/yr
+7. **Senior Engineer — Oazo** — Warsaw, Poland | Full-time | $36,000--$61,000/yr
+
+*Note: Positions 2--7 appear to be legacy MakerDAO-era listings and may no longer be active under the Sky brand. Verify directly before applying.*

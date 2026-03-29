@@ -136,3 +136,39 @@ Rotates capital between crypto lending and RWA lending based on market condition
 - [High Yield Instant Docs](https://steakhouse.financial/docs/products/vault-products/current/high-yield-instant)
 - [The Steakhouse USD Machine](https://kitchen.steakhouse.financial/p/the-steakhouse-usd-machine)
 - [Steakhouse on DefiLlama](https://defillama.com/protocol/steakhouse-financial)
+
+---
+
+## Job Opportunities
+
+### Open Positions (as of 2026-03-29)
+
+**Source: [Steakhouse Financial Careers](https://www.steakhouse.financial/career)**
+
+1. **Head of Trading & Market Structure** — Remote (offices in NYC, Miami, Central Europe) | Full-time
+   > Senior role at Grove Labs (Steakhouse subsidiary) focused on developing and operating trading activities for market-neutral and delta-neutral strategies across centralized and decentralized venues. Responsibilities include managing a basis book with near-zero net delta positioning, executing hedging strategies across CME and major exchanges, optimizing collateral and financing across USD/stablecoins/RWAs, defining parameters for delta-neutral vault strategies on decentralized infrastructure, collaborating with engineering on vault logic and rebalancing rules, monitoring vault health metrics (TVL, yield, model deviations), establishing real-time controls and circuit-breakers, performing daily PnL attribution, stress testing, and maintaining audit-ready documentation. Requires 3--5+ years running cash-and-carry or basis strategies in crypto or TradFi, PnL attribution expertise, deep crypto market microstructure knowledge, hands-on Python, and operational discipline. Preferred: staked ETH yield integration, DeFi vault strategy design, tokenized fund experience, relationships with regulated custodians. Compensation: competitive salary, equity, token, and carry components.
+   >
+   > [Apply here](https://www.steakhouse.financial/careers/head-of-trading-market-structure)
+
+2. **Senior Market Infrastructure Software Engineer** — Remote (offices in NYC, Miami, Central Europe) | Full-time
+   > Technical leader behind the software infrastructure powering efficient DeFi markets. Lead Python codebase development and scaling for infrastructure that currently monitors and operates Morpho and Kamino vaults (>$2B TVL). Implement testing, monitoring, and security protocols. Review existing products for safety assessment. Build tooling and automation. Requires 5+ years hands-on Python experience, smart contract comprehension, market infrastructure background (TradFi/CeFi/DeFi), understanding of major DeFi protocols (Uniswap, Curve, Balancer), deep DeFi lending protocol expertise (Morpho, Aave, Compound, Kamino), and backend system development experience (Node.js, Rust, Go, Python). Compensation: competitive salary with bonus and equity, $3,500 WFH stipend.
+   >
+   > [Apply here](https://www.steakhouse.financial/careers/senior-market-infrastructure-software-engineer)
+
+3. **Senior Full Stack Engineer** — Remote | Full-time
+   > Lead development of next-generation on-chain DeFi experiences, shipping products that scale to millions of users on infrastructure processing billions in value. Deploy modern full-stack web applications, take leadership in architectural decisions, work closely with Solidity engineers to integrate systems and API endpoints, and guide junior/mid-level engineers. Requires 5+ years software engineering with TypeScript, React, NextJS, Tailwind, TanStack Query (T3 stack), Python, and SQL; 2+ years developing decentralized applications; expertise in backend (Node.js, Python, Go); practical DeFi protocol experience (lending, derivatives, AMMs, stablecoins); Bachelor's or above in CS/Engineering. Compensation: competitive salary, future token rights, and equity.
+   >
+   > [Apply here](https://www.steakhouse.financial/careers/senior-full-stack-engineer)
+
+4. **General Interest** — Remote | Full-time
+   > Open application for exceptional candidates interested in building products for the stablecoin economy. Competitive compensation, high-impact work with major financial institutions and DeFi projects, remote culture with conference travel.
+   >
+   > [Apply here](https://www.steakhouse.financial/careers/general-interest)
+
+**Source: [LinkedIn (Steakhouse Financial)](https://ky.linkedin.com/company/steakhouse-financial)**
+
+*No additional positions found beyond those listed on the company website.*
+
+**Source: Web3 Career Boards ([cryptocurrencyjobs.co](https://cryptocurrencyjobs.co/startups/steakhouse-financial/), [web3.career](https://web3.career))**
+
+*No active positions found on cryptocurrencyjobs.co* (all previous listings closed). The same positions from the company website appear cross-posted on various aggregators.

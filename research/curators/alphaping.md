@@ -34,3 +34,24 @@ USDC Forex V2, Frax USD Enhanced V2, APXUSD V2, LINK Enhanced V2
 ## Unique Edge
 
 Philosophy: "Risk is a matter of definition and enforcement rather than prediction or optimization" -- explicitly anti-discretionary. Does NOT take custody, make discretionary decisions outside mandate, override protocol execution, or provide guarantees/insurance. Longest tenure among smaller curators (founded 2017). Multi-protocol presence (Morpho, Euler, IPOR).
+
+## Job Opportunities
+
+### Open Positions (as of 2026-03-29)
+
+**Source: [AlphaPing Website](https://alphaping.ch/)**
+- The AlphaPing website (alphaping.ch) has no careers page, no jobs section, and no hiring information anywhere on the site.
+- Site sections: Vaults, How It Works, Risk & Proof, FAQ, Partner with Us -- none reference employment.
+
+**Source: [LinkedIn](https://www.linkedin.com/company/alphaping-gmbh)**
+- AlphaPing GmbH has a LinkedIn company page. No specific job postings were found via search.
+
+**Source: [X/Twitter](https://x.com/0xAlphaping)**
+- Active social presence but no job postings found.
+
+**Source: web3 job boards (web3.career, crypto.jobs, cryptocurrencyjobs.co)**
+- No AlphaPing listings found on any web3 job boards.
+
+*No open positions found across any source.*
+
+**Summary**: AlphaPing GmbH is a small Swiss firm (est. 2017) that does not appear to be publicly hiring. No careers page exists on their website and no listings appear on any job board. For inquiries, contact via their website's "Partner with Us" section or reach out on X (@0xAlphaping).

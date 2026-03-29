@@ -145,3 +145,22 @@ Together these three curators hold ~70% of all Morpho curator TVL (~$5.9B total)
 - [PYUSD vault (Morpho)](https://app.morpho.org/ethereum/vault/0xb576765fB15505433aF24FEe2c0325895C559FB2/sentora-pyusd-main)
 - [Founding announcement (PR Newswire)](https://www.prnewswire.com/news-releases/intotheblock-and-trident-merge-to-launch-sentora-securing-25m-to-create-first-compliant-institutional-defi-platform-for-yield-liquidity-and-risk-management-302447198.html)
 - [EtherFi case study](https://sentora.com/case-studies/sentora-s-1-4b-tvl-breakthrough-with-etherfi)
+
+---
+
+## Job Opportunities
+
+### Open Positions (as of 2026-03-29)
+
+**Source: [Sentora Careers Page](https://sentora.com/careers)**
+
+*No open positions found.* The careers page explicitly states: "There Are No Open Positions Currently." Interested candidates can use the "Get in Touch" contact option to inquire about future opportunities.
+
+**Source: [LinkedIn (Sentora)](https://www.linkedin.com/company/sentorahq)**
+
+1. **Sales and Partnerships Lead** — United States | Full-time
+   > Drive institutional partnerships and growth for Sentora's DeFi platform. The role seeks candidates with deep expertise in DeFi, quantitative trading, or growth, a proven track record in high-stakes partnerships, and the ability to thrive at a fast-paced "day zero" environment. Full details available at the [LinkedIn posting](https://www.linkedin.com/jobs/view/sales-and-partnerships-lead-at-sentora-4382419805).
+
+**Source: Web3 Career Boards ([web3.career](https://web3.career), [crypto.jobs](https://crypto.jobs), [cryptocurrencyjobs.co](https://cryptocurrencyjobs.co))**
+
+*No open positions found on any of the major web3 job boards for Sentora as of this date.*

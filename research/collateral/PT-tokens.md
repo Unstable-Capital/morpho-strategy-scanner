@@ -148,3 +148,84 @@ The high yields available through PT looping reflect compensation for this stack
 - [InfiniFi (Nansen)](https://research.nansen.ai/articles/understanding-infini-fi-the-on-chain-fractional-reserve-banking-protocol)
 - [Midas mHYPER (CoinGecko)](https://www.coingecko.com/en/coins/midas-mhyper)
 - [Pendle PT as Collateral](https://docs.pendle.finance/Developers/Oracles/PTAsCollateral/)
+
+---
+
+## Pendle Finance — Job Opportunities
+
+### Open Positions (as of 2026-03-29)
+
+**Source: [Pendle Finance Website](https://www.pendle.finance/)**
+
+No dedicated careers page found on pendle.finance. Pendle does not maintain a public careers section on their main website.
+
+**Source: [TalentTribe Asia](https://www.talenttribe.asia/companies/pendle-finance)**
+
+TalentTribe lists 3 open positions at Pendle (job IDs: 7WUPoQ, KWdn5l, DT4CNB) at their Singapore office (38 N Canal Rd, Singapore 059294). Specific job titles and descriptions are not publicly rendered on the page due to client-side rendering.
+
+**Source: [Bondex — Product Manager](https://network.bondex.app/job/pendle/product-manager/9729565)**
+
+1. **Product Manager** — Singapore (Hybrid, 2 days/week in office) | Full-Time
+   - **Salary:** $72,000 – $100,000/year
+   - **Level:** Mid-Level
+   - **Referral bounty:** $7,000
+   > Pendle seeks a self-driven and creative Product Manager to lead the end-to-end lifecycle of product features, from research and ideation to execution and evaluation. The role involves identifying user friction points and designing solutions considering technical constraints, collaborating with engineers to implement proposed features, conducting user research and analyzing market trends, and executing A/B testing and cross-functional initiatives. Requirements: Fast learner capable of adapting to emerging challenges; strong DeFi interest with blockchain protocol familiarity; proficiency in roadmapping, strategy, and stakeholder management; experience with user research, product analysis, and team leadership.
+
+**Source: [Bondex — Algorithmic Trading Strategist](https://network.bondex.app/job/pendle/algorithmic-trading-strategist/6658538)**
+
+2. **Algorithmic Trading Strategist** — Remote (Singapore, Malaysia, Vietnam) | Full-Time
+   - **Salary:** Competitive (not disclosed)
+   - **Level:** Junior
+   - **Referral bounty:** $5,000
+   > Pendle seeks a sharp, highly motivated Algorithmic Trading Strategist to join their core team and play a crucial role in the launch and growth of Boros. The role involves designing, building, and optimizing market-making systems that will contribute to liquidity on the Boros platform, working directly with founders and core engineering team. Requirements: Strong understanding of market microstructure, order book dynamics, and trading strategies (market making, arbitrage, etc.); programming experience with Python, Typescript, Go, or Rust; data analysis capabilities; risk management expertise.
+
+**Source: [Wellfound — Expression of Interest](https://wellfound.com/jobs/2855485-product)**
+
+3. **General Expression of Interest (Product & Other Roles)** — Hong Kong, Japan, Singapore, Indonesia, Malaysia, Taiwan, Vietnam, Thailand | Open
+   > Pendle welcomes expressions of interest from blockchain developers, product managers, operations specialists, designers, and DeFi enthusiasts. Applicants should include a resume/CV, a brief cover letter outlining interest in Pendle and DeFi, and a summary of relevant experience and what kind of role they envision at Pendle. This is an open-ended talent pool rather than a specific job posting.
+
+**Source: [LinkedIn — Pendle](https://www.linkedin.com/company/pendlefinance)**
+
+Pendle has 37 employees and 968 followers on LinkedIn. No specific job postings found on LinkedIn as of this date.
+
+**Source: [Web3.career](https://web3.career/web3-companies/pendle_finance)**
+
+Previously listed a Solidity Developer role ($50K–$120K, Singapore, Full-Time) — now marked as closed/expired.
+
+**Source: [CryptocurrencyJobs.co](https://cryptocurrencyjobs.co/startups/pendle/)**
+
+No open positions. Previously listed a Social Media Account Manager (Singapore/Remote, $40K–$54K) — now closed.
+
+**Source: [CryptoJobsList](https://cryptojobslist.com/companies/pendle)**
+
+*No open positions listed as of March 2026.*
+
+**Source: [Spartan Group Job Board](https://jobs.spartangroup.io/companies/pendle-finance)**
+
+*No open positions listed — "This company does not have jobs relevant to this job board at this time."*
+
+### Summary
+
+Pendle Finance (11–50 employees, Singapore HQ) has **2 confirmed active job postings** (Product Manager and Algorithmic Trading Strategist) plus a **general expression-of-interest pipeline** for various roles across Asia-Pacific. No positions found on major web3 job boards (web3.career, crypto.jobs, cryptocurrencyjobs.co) — Pendle appears to recruit primarily through Bondex, Wellfound, and TalentTribe.
+
+---
+
+## Strata Finance (Frontera Labs) — Job Opportunities
+
+Strata is a generalized risk-tranching protocol that packages on-chain and off-chain yield strategies into tokenized senior and junior tranches (srUSDe/jrUSDe, srNUSD/jrNUSD). Strata is developed by **Frontera Labs**, which raised $3M in a seed round (Dec 2025) led by Maven 11 with backing from Lightspeed Faction. Originally accelerated by Ethena and backed early by the Ethena Foundation. TVL: $210M+. The $STRATA token launch is expected after Epoch 2 ends (April 2026).
+
+### Open Positions (as of 2026-03-29)
+
+**Source: [strata.markets](https://strata.markets)**
+
+*No open positions found.* The website is a minimal DeFi application interface with no careers page, team page, or hiring links identified.
+
+**Source: Frontera Labs (Protocol Developer)**
+
+*No open positions found.* Frontera Labs does not appear to have a public careers page or LinkedIn company page dedicated to the Strata DeFi protocol. Web searches for "Frontera Labs" return unrelated companies (Frontera Health, Frontera Consulting, etc.). The team appears to be small and early-stage following their $3M seed round.
+
+**Source: [LinkedIn](https://www.linkedin.com/)** — No LinkedIn company page found for Frontera Labs (Strata DeFi). A "Strata Labs" LinkedIn page exists but appears unrelated.
+
+**Source: Web3 Job Boards ([web3.career](https://web3.career), [crypto.jobs](https://crypto.jobs), [cryptocurrencyjobs.co](https://cryptocurrencyjobs.co))** — *No listings found for Strata Finance, Strata Markets, or Frontera Labs.*
+
+**How to reach:** Community channels for Strata include Twitter/X (@strata_money), Discord, and the protocol's docs at [docs.strata.markets](https://docs.strata.markets). Given the early stage (seed-funded, pre-token), hiring is likely informal and may be announced via Twitter or Discord.

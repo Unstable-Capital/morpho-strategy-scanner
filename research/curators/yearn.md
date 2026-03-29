@@ -33,3 +33,34 @@ OG USDC, OUSD Vault V2
 ## Unique Edge
 
 Brand recognition and track record unmatched among smaller curators. Multi-tier risk structure (Yearn / OG / Degen) offers clear depositor choice. Automated monitoring infrastructure (GitHub Actions, Tenderly) more sophisticated than most. Api3 OEV partnership brings unique yield source. Note: Lower TVL on Morpho ($4.9M) relative to brand -- Morpho is a small part of broader Yearn ecosystem.
+
+## Job Opportunities
+
+### Open Positions (as of 2026-03-29)
+
+**Source: [Yearn Website](https://yearn.fi/)**
+- Yearn does not have a traditional careers page. It operates as a decentralized collective using a **proof-of-work contribution model** rather than formal hiring.
+- "Show us how you can add value, are aligned to our principles, and you can join our community."
+- Contributors can: complete bounties, continuously contribute in an open role, or create their own role.
+- Both part-time and full-time contributors welcome; autonomous remote work supported.
+- Compensation: "highly competitive grants"
+- Contact: people@yearn.finance (include role name in subject line, no attachments)
+
+**Source: [DAOmatch - Yearn](https://daomatch.xyz/dao/yearn)**
+- Section titled "Yearn is hiring for the following open positions" -- but **no active positions listed**.
+- Closed positions include: Technical Writer, Sr. Security Auditor, Sr. Smart Contract Engineer, Smart Contracts Engineer, Software Engineer, Front-end Developer, Product Owner, General Application, Marketing Coordinator/Researcher, Project Manager, TypeScript Developer, DevOps Engineer.
+
+**Source: [web3.career](https://web3.career/web3-companies/yearn-finance-1)**
+- 1 listing found, now **closed**:
+1. **Smart Contract Engineer** -- Remote | Full-time
+   > Collaborate with teams to rapidly iterate, prototype, experiment, and launch products. Own full product cycles, conduct code audits, drive protocol integrations. Minimum 3 years dev experience, deep EVM/cryptography understanding, extensive Solidity (1+ year), JavaScript/Python proficiency, Git/GitHub. Posted Nov 2021, no longer accepting applications.
+
+**Source: [LinkedIn](https://www.linkedin.com/company/iearn-finance)**
+- Company page exists. No specific current openings confirmed via search.
+
+**Source: web3 job boards (web3.career, crypto.jobs, cryptocurrencyjobs.co)**
+- No active Yearn Finance listings found on any board.
+
+*No formal open positions found.*
+
+**Summary**: Yearn does not hire traditionally. It operates as a decentralized collective where contributors prove value through work, then receive competitive grants. No formal open positions are currently listed on any platform. To contribute, join their Discord/Forum/GitHub and demonstrate value, or email people@yearn.finance with a brief pitch. Historical roles have included smart contract engineers, security auditors, front-end developers, and technical writers.

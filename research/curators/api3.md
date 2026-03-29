@@ -33,3 +33,34 @@ Core USDC, dCOMP USDC
 - **Self-reinforcing flywheel**: Protocols capture OEV -> fund user incentives -> increased activity -> more liquidation events -> more OEV.
 - Yearn Finance was inaugural curator partner for OEV-Boosted Vaults (received A rating alongside Steakhouse and Gauntlet).
 - Structurally unique -- no other curator is also an oracle provider.
+
+## Job Opportunities
+
+### Open Positions (as of 2026-03-29)
+
+**Source: [API3 Website](https://api3.org/)**
+- API3's main website no longer has a visible careers/open-positions page (previous URL api3.org/open-positions returns 404).
+- Contact for jobs: jobs@api3.org
+
+*No open positions found on the API3 website.*
+
+**Source: [Cryptocurrency Jobs](https://cryptocurrencyjobs.co/startups/api3/)**
+- "There are no job openings at API3 listed on Cryptocurrency Jobs right now."
+- Previously posted (now closed): API Integration Tooling Developer, Developer Advocate, Senior Backend Developer, Senior Frontend Developer, Senior Smart Contract Developer, Senior Software Engineer, Smart Contract Platform/dApp Integration Engineer, Software Developer, Copywriter -- all Remote.
+
+**Source: [web3.career](https://web3.career/web3-companies/api3-dao)**
+- All positions closed:
+1. **API3 Monitoring Agent (CST timezone) x2** -- Remote | Full-time | $20k-$40k
+   > Monitor system APIs, errors, and critical areas during weekends. Requires ability to spot abnormalities and identify potential issues swiftly. Must be located near CST timezone (not USA/Canada).
+2. **API3 Sentinel** -- Remote | Full-time | $20k-$40k
+   > Monitor system APIs, errors, chats, charts, and other critical areas. Basic EVM blockchain knowledge preferred.
+3. **Ecosystem Manager (Marketing & Growth)** -- Remote | Full-time | $40k-$80k
+   > 3+ years marketing experience. Develop and execute marketing strategies, build partnerships, and engage with the community.
+
+**Source: [LinkedIn](https://www.linkedin.com/company/api3)**
+- Company page exists; no specific current openings confirmed via search.
+
+**Source: web3 job boards (web3.career, crypto.jobs, cryptocurrencyjobs.co)**
+- No active API3 listings found on any of these boards as of this date.
+
+**Summary**: API3 appears to have no open positions at this time. The DAO operates with a lean team and historically posts low-salary monitoring/sentinel roles ($20k-$40k) plus occasional engineering and marketing roles. Apply via jobs@api3.org.

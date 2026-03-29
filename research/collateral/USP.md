@@ -24,3 +24,30 @@ Lower Risk (RWA/T-bill backed) — RWA bonds + Treasuries.
 
 - [Gate.io USP intro](https://www.gate.com/tr/learn/articles/introduction-to-the-pi-protocol-and-its-first-yield-generating-stablecoin-usp/7854)
 - [Cryptonomist USP](https://en.cryptonomist.ch/2025/02/19/usp-the-new-yield-bearing-stablecoin-from-the-co-founder-of-tether/)
+
+---
+
+## Job Opportunities
+
+### Open Positions (as of 2026-03-29)
+
+**Source: Pi Protocol Website**
+
+*No public careers page found.* Pi Protocol does not appear to have a publicly accessible website with a careers section. The project launched its beta in 2025 and communicates primarily through press releases and social media.
+
+**Source: [LinkedIn — Pi Protocol](https://www.linkedin.com/company/piprotocol/)**
+
+*No specific job postings were found on LinkedIn for Pi Protocol (the USP stablecoin issuer).* Note: LinkedIn searches return results for the unrelated "Pi Network" — this is NOT the same entity.
+
+**Source: Web3 Job Boards ([web3.career](https://web3.career/), [crypto.jobs](https://crypto.jobs/), [cryptocurrencyjobs.co](https://cryptocurrencyjobs.co/))**
+
+*No listings found for Pi Protocol on any major web3 job board.*
+
+### Notes
+
+- Pi Protocol is led by:
+  - **Reeve Collins** — Chairman; co-founded Tether in 2013 and served as its first CEO until 2015. Serial entrepreneur in the crypto space.
+  - **Bundeep Singh Rangar** — CEO; previously founded TradFi network InsurTech; worked on the listing of the first DeFi ETP.
+- The protocol launched its beta version in 2025 with a three-token architecture (USP + USI + USPi).
+- Early-stage project; team size and hiring plans not publicly disclosed.
+- Monitor press releases and their LinkedIn page for future openings.

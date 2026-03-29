@@ -116,3 +116,53 @@ Gauntlet and Sentora are **separate companies** with no corporate relationship. 
 - [Frontier vaults announcement](https://www.gauntlet.xyz/resources/introducing-gauntlet-frontier-vaults-on-the-hunt-for-defi-yields)
 - [$775M supply event](https://www.gauntlet.xyz/resources/sustainable-apys-at-scale-how-gauntlets-active-curation-on-morpho-handled-a-775-million-supply-event)
 - [Nov 2025 stress report](https://www.gauntlet.xyz/resources/market-report-liquidity-stress-period-nov-2025)
+
+---
+
+## Job Opportunities
+
+### Open Positions (as of 2026-03-29)
+
+**Source: [Gauntlet Careers Page](https://www.gauntlet.xyz/careers)**
+
+1. **Head of Talent** — New York / Remote | Full-time
+   > Drive Gauntlet's recruiting strategy to find, engage, and hire top crypto talent globally. Build recruiting processes and people management programs from the ground up. Hire and train junior employees on the Talent Acquisition team. Requires experience recruiting for highly specialized technical talent (crypto experience preferred but not required), deep knowledge across the entire candidate lifecycle, and a data-driven approach to decision-making. Salary: $175,000--$200,000 + equity. Remote-first (US & Canada), 100% paid medical/dental/vision.
+
+2. **DeFi Business Development Representative** — New York / Remote | Full-time
+   > Secure partnerships for Gauntlet products with fintechs, exchanges, wallets, DeFi protocols, and others. Execute aggressive outbound partnership strategies, own the full sales cycle from lead to close, meet quarterly revenue/TVL KPIs. Work with Product, Engineering, Data Science, and Finance teams. Requires 4+ years work experience with 2+ years in partnerships/BD/sales at a technology company or financial institution. Salary: $120,000--$140,000 + equity.
+
+3. **Senior Software Engineer: Trading Infrastructure** — New York / Remote | Full-time
+   > Build the backbone of high-performance derivatives trading infrastructure. Work with experienced trading and finance professionals on critical systems managing real capital in live crypto markets. Requires 6+ years professional software engineering, strong Python/Rust/TypeScript proficiency, experience building low-latency or high-throughput systems, designing scalable distributed systems, and hands-on Web3 experience with smart contracts and on-chain data. Salary: $185,000--$225,000 + equity.
+
+4. **Software Engineer: Application & Systems (Gauntlet App)** — New York / Remote | Full-time
+   > Build the next-generation DeFi dApp enabling users to interact directly with vaults. Part of a newly formed product pod focused on evolving the dashboard into a revenue-connected product. Requires proficiency in TypeScript and React (Next.js a plus), strong understanding of blockchain/DeFi protocols, proven ability to design user-centric applications. Salary: $165,000--$205,000 + equity.
+
+5. **Product Manager, Data and Reporting** — Remote | Full-time
+   > Own the productization of Gauntlet's core metrics for internal decision making and external transparency. Ensure Gauntlet App metrics align with third-party aggregators (DefiLlama parity), publish and govern a company-wide metrics catalog, establish data QA gates (anomaly detection, backtesting, schema validation), train stakeholders, and coordinate with Communications and BD on public reporting. Requires 3+ years in Product Management or Data Product roles with end-to-end ownership of metrics/reporting in fintech, crypto, or analytics-heavy products. Engineering degree or equivalent experience required. Salary: $170,000--$190,000 + equity.
+
+**Source: [LinkedIn (Gauntlet)](https://www.linkedin.com/company/gauntlet-xyz/jobs)**
+
+Same positions as listed on the careers page, cross-posted to LinkedIn.
+
+**Source: [web3.career — Gauntlet](https://web3.career/web3-companies/gauntlet)**
+
+The following additional positions are listed on web3.career (some may be cross-posted from the Gauntlet careers page or Lever board):
+
+6. **Accounting Lead** — Remote | Full-time | $120,000--$140,000
+7. **Director of Security** — New York | Full-time | $148,000--$151,000
+8. **Technical Recruiter** — Remote | Full-time | $135,000--$155,000
+   > Identify, attract, and close top-tier engineering talent in crypto. Operate as a strategic partner to help scale teams.
+9. **Quant Research Engineer (New Grad)** — Remote | Full-time | $120,000--$150,000
+   > Requires Bachelor's or Master's in CS, Mathematics, Physics, EE, or related quantitative field with expected 2026 graduation. Strong Python programming abilities.
+10. **Protocol Strategist** — Remote (NYC/LA/SF) | Full-time | $140,000--$175,000
+11. **Software Engineer: Infrastructure** — Remote | Full-time | $165,000--$205,000
+12. **Software Engineer: Data** — Remote | Full-time | $165,000--$205,000
+13. **DeFi Researcher** — Remote | Full-time | $165,000--$205,000
+14. **Trading Portfolio Operations Lead** — Singapore | Full-time | $68,000--$90,000
+15. **Engineering Manager, Research** — Remote | Full-time | $180,000--$220,000
+
+**Source: [cryptocurrencyjobs.co — Gauntlet](https://cryptocurrencyjobs.co/startups/gauntlet/)**
+
+*No active positions found* (all previous listings marked as closed). The same positions appear on web3.career and Gauntlet's direct careers page.
+
+**All positions** are remote-first (US & Canada unless otherwise noted), with benefits including 100% paid medical/dental/vision premiums, regular company retreats, and cross-country office visit perks.
